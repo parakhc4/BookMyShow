@@ -6,6 +6,8 @@ import java.util.*;
 
 @Getter
 @Setter
+
+@Entity
 public class BaseModel {
     private Long id;
     private Date createdAt;
