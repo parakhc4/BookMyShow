@@ -11,7 +11,7 @@ import java.util.*;
 @Getter
 @Setter
 
-@Entity
+@MappedSuperclass
 public class BaseModel {
     @Id
     @GeneratedValue(strategy= GenerationType.AUTO)
