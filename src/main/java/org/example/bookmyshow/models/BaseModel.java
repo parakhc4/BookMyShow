@@ -23,6 +23,7 @@ public class BaseModel {
     private Date createdAt;
 
     // So this is required to indicate to springboot that this table is being used for the updation timestamp
+    // This is auto filled
     @UpdateTimestamp
     private Date updatedAt;
 }
