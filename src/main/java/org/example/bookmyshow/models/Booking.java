@@ -11,6 +11,8 @@ import java.util.List;
 @Setter
 @Entity
 public class Booking extends BaseModel{
+    // Booking M:1 User
+    @ManyToOne
     private User user;
     private List<ShowSeat> showSeats;
     private Double amount;
