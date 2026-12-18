@@ -1,0 +1,19 @@
+package org.example.bookmyshow.models;
+
+import jakarta.persistence.Entity;
+import lombok.Getter;
+import lombok.Setter;
+import org.example.bookmyshow.enums.BookingStatus;
+
+import java.util.List;
+
+@Getter
+@Setter
+
+public class Booking extends BaseModel{
+    private User user;
+    private List<ShowSeat> showSeats;
+    private Double amount;
+    private List<Payment> payments;
+    private BookingStatus status;
+}
