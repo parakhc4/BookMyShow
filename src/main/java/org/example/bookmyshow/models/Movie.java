@@ -4,5 +4,5 @@ public class Movie {
 
     private String name;
     private Integer rating;
-    private List<Feature> features;
+    private List<Features> features;
 }
