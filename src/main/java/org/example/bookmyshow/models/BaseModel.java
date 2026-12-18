@@ -10,6 +10,8 @@ import java.util.*;
 @Getter
 @Setter
 
+//LESSON
+// For Basemodel we don't want to explicitly create a DB table 
 @MappedSuperclass
 public class BaseModel {
     @Id
