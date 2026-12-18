@@ -18,6 +18,7 @@ public class BaseModel {
     private Long id;
 
     // So this is required to indicate to springboot that this table is being used for the creation timestamp
+    // This is auto filled
     @CreationTimestamp
     private Date createdAt;
 
