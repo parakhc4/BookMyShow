@@ -11,7 +11,7 @@ import java.util.*;
 @Setter
 
 //LESSON
-// For Basemodel we don't want to explicitly create a DB table 
+// For Basemodel we don't want to explicitly create a DB table
 @MappedSuperclass
 public class BaseModel {
     @Id
@@ -24,6 +24,7 @@ public class BaseModel {
     @CreationTimestamp
     private Date createdAt;
 
+    //LESSON
     // So this is required to indicate to springboot that this table is being used for the updation timestamp
     // This is auto filled
     @UpdateTimestamp
