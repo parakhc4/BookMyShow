@@ -11,6 +11,7 @@ import java.util.List;
 @Setter
 @Entity
 public class Booking extends BaseModel{
+    // LESSON : Cardinality
     // Booking M:1 User
     @ManyToOne
     private User user;
