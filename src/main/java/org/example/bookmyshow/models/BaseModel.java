@@ -9,6 +9,8 @@ import java.util.*;
 
 @Entity
 public class BaseModel {
+    @Id
+    @GeneratedValue(strategy= GenerationType.AUTO)
     private Long id;
     private Date createdAt;
 }
