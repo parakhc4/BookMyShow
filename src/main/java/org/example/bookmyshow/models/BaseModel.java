@@ -16,6 +16,7 @@ public class BaseModel {
     @Id
     @GeneratedValue(strategy= GenerationType.AUTO)
     private Long id;
+    @CreationTimestamp
     private Date createdAt;
     private Date updatedAt;
 }
