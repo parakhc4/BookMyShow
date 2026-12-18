@@ -18,5 +18,6 @@ public class BaseModel {
     private Long id;
     @CreationTimestamp
     private Date createdAt;
+    @UpdateTimestamp
     private Date updatedAt;
 }
