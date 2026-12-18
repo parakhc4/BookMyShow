@@ -9,7 +9,7 @@ import java.util.List;
 
 @Getter
 @Setter
-
+@Entity
 public class Booking extends BaseModel{
     private User user;
     private List<ShowSeat> showSeats;
