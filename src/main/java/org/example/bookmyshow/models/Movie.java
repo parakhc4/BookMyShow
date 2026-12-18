@@ -1,6 +1,16 @@
 package org.example.bookmyshow.models;
 
-public class Movie {
+import jakarta.persistence.Entity;
+import lombok.Getter;
+import lombok.Setter;
+import org.example.bookmyshow.enums.Features;
+
+import java.util.List;
+
+@Getter
+@Setter
+@Entity
+public class Movie extends BaseModel {
 
     private String name;
     private Integer rating;
