@@ -16,6 +16,8 @@ public class BaseModel {
     @Id
     @GeneratedValue(strategy= GenerationType.AUTO)
     private Long id;
+
+    // So this is required to indicate to springboot that this table is being used for the creation timestamp
     @CreationTimestamp
     private Date createdAt;
     @UpdateTimestamp
