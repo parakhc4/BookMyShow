@@ -2,6 +2,8 @@ package org.example.bookmyshow.models;
 
 
 import jakarta.persistence.Entity;
+import jakarta.persistence.EnumType;
+import jakarta.persistence.Enumerated;
 import jakarta.persistence.ManyToOne;
 import lombok.Getter;
 import lombok.Setter;
@@ -19,6 +21,7 @@ public class Payment extends BaseModel{
     @ManyToOne
     private Booking booking;
     private PaymentMode mode;
+    @Enumerated(EnumType.STRING)
     private PaymentStatus status;
     private Date date;
 

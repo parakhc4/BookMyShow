@@ -1,9 +1,7 @@
 package org.example.bookmyshow.models;
 
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.ManyToMany;
-import jakarta.persistence.OneToMany;
+import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;
 import org.example.bookmyshow.enums.Features;
@@ -20,5 +18,7 @@ public class Screen extends BaseModel{
     private List<Seat> seats;
     @OneToMany
     private List<Show> shows;
+    @Enumerated(EnumType.STRING)
+    @ElementCollection
     private List<Features> features;
 }
