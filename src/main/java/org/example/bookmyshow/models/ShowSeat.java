@@ -18,6 +18,6 @@ public class ShowSeat extends BaseModel{
     @ManyToOne
     private Seat seat;
     @Enumerated(EnumType.STRING)
-    private ShowSeat status;
+    private SeatStatus status;
 
 }
