@@ -6,6 +6,7 @@ import jakarta.persistence.Enumerated;
 import jakarta.persistence.ManyToOne;
 import lombok.Getter;
 import lombok.Setter;
+import org.example.bookmyshow.enums.SeatStatus;
 
 @Getter
 @Setter
