@@ -11,7 +11,6 @@ import java.util.List;
 @Setter
 @Entity
 public class Movie extends BaseModel {
-
     private String name;
     private Integer rating;
     private List<Features> features;
