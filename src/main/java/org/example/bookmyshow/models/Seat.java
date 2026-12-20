@@ -13,6 +13,8 @@ public class Seat extends BaseModel{
 
     @ManyToOne
     private SeatType seatType;
+    // LESSON : If a particular field is not allowed to be a column name, just use @Column(name = "")
+    @Column(name="seat_row")
     private Integer row;
     private Integer column;
 
