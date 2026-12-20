@@ -28,5 +28,8 @@ public class Booking extends BaseModel{
 
     @OneToMany
     private List<Payment> payments;
+
+    // LESSON : @Enumerated annotation for enums
+    @Enumerated(EnumType.STRING)
     private BookingStatus status;
 }
