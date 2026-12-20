@@ -7,7 +7,6 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class BookMyShowApplication {
 
     public static void main(String[] args) {
-        System.out.println("Only love has a price to pay");
         SpringApplication.run(BookMyShowApplication.class, args);
     }
 
