@@ -13,5 +13,7 @@ import java.util.List;
 public class Movie extends BaseModel {
     private String name;
     private Integer rating;
+    @Enumerated(EnumType.STRING)
+    @ElementCollection
     private List<Features> features;
 }
