@@ -9,7 +9,7 @@ import java.util.Date;
 
 @Getter
 @Setter
-@Entity
+@Entity(name="bms_show ")
 public class Show extends BaseModel{
 
     @ManyToOne
