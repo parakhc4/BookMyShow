@@ -16,6 +16,6 @@ public class User extends BaseModel{
     private String email;
     private String password;
 
-    @OneToMany
+    @OneToMany(mappedBy="user")
     private List<Booking> bookings;
 }

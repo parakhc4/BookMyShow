@@ -14,11 +14,16 @@ import java.util.List;
 public class Screen extends BaseModel{
     private String name;
 
-    @OneToMany
+    @OneToMany(mappedBy = "screen")
     private List<Seat> seats;
-    @OneToMany
+    @OneToMany(mappedBy = "screen")
     private List<Show> shows;
     @Enumerated(EnumType.STRING)
     @ElementCollection
     private List<Features> features;
+    @ManyToOne
+    private Theatre theatre;
 }
+// mapping table : screen id | Feature
+//                      1  | TWO_D
+//                      1  | DOLBY

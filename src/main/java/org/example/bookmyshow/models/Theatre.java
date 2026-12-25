@@ -17,6 +17,6 @@ public class Theatre extends BaseModel{
     // Theatere M:1 Region
     @ManyToOne
     private Region region;
-    @OneToMany
+    @OneToMany(mappedBy = "theatre")
     private List<Screen> screens;
 }

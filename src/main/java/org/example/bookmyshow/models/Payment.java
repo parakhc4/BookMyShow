@@ -20,6 +20,7 @@ public class Payment extends BaseModel{
 
     @ManyToOne
     private Booking booking;
+    @Enumerated(EnumType.STRING)
     private PaymentMode mode;
     @Enumerated(EnumType.STRING)
     private PaymentStatus status;

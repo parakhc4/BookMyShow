@@ -19,12 +19,12 @@ public class Booking extends BaseModel{
     @ManyToOne
     private Show show;
 
-    @OneToMany
+    @OneToMany(mappedBy = "booking")
     private List<ShowSeat> showSeats;
 
     private Double amount;
 
-    @OneToMany
+    @OneToMany(mappedBy="booking")
     private List<Payment> payments;
 
     // LESSON : @Enumerated annotation for enums

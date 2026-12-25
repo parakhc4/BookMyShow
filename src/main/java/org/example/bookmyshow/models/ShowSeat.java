@@ -20,5 +20,7 @@ public class ShowSeat extends BaseModel{
     private Seat seat;
     @Enumerated(EnumType.STRING)
     private SeatStatus status;
+    @ManyToOne
+    private Booking booking;
 
 }

@@ -13,7 +13,7 @@ public class ShowSeatType extends BaseModel{
     @ManyToOne
     private Show show;
     @ManyToOne
-    private ShowSeatType showSeatType;
+    private SeatType seatType;
     private Double price;
 
 }

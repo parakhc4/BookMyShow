@@ -13,6 +13,6 @@ import java.util.List;
 public class Region extends BaseModel{
     private String name;
 
-    @OneToMany
+    @OneToMany(mappedBy = "region")
     private List<Theatre> theatres;
 }
