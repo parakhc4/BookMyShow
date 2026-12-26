@@ -1,5 +1,15 @@
 package org.example.bookmyshow;
 
+import org.example.bookmyshow.models.Movie;
+import org.example.bookmyshow.models.Region;
+import org.example.bookmyshow.models.Screen;
+import org.example.bookmyshow.models.Theatre;
+import org.example.bookmyshow.repositories.MovieRepository;
+import org.example.bookmyshow.repositories.RegionRepository;
+import org.example.bookmyshow.repositories.ScreenRepository;
+import org.example.bookmyshow.repositories.TheatreRepository;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.CommandLineRunner;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
